@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>اختبار عن المملكة العربية السعودية</title>
+</head>
+<body>
+
+    <h1>اختبار معلومات عن المملكة العربية السعودية</h1>
+    <p>اختر الإجابة الصحيحة لكل سؤال من الأسئلة العشرة التالية، ثم اضغط على زر إظهار النتيجة في الأسفل:</p>
+
+    <hr>
+
+    <form id="quizForm">
+
+        <h3>1. من هو مؤسس الدولة السعودية الأولى؟</h3>
+        <input type="radio" name="q1" value="1"> الإمام محمد بن سعود<br>
+        <input type="radio" name="q1" value="0"> الإمام تركي بن عبدالله<br>
+        <input type="radio" name="q1" value="0"> الملك عبدالعزيز آل سعود<br>
+        <input type="radio" name="q1" value="0"> الإمام فيصل بن تركي<br>
+
+        <h3>2. ما هي عاصمة الدولة السعودية الأولى؟</h3>
+        <input type="radio" name="q2" value="0"> الرياض<br>
+        <input type="radio" name="q2" value="1"> الدرعية<br>
+        <input type="radio" name="q2" value="0"> جدة<br>
+        <input type="radio" name="q2" value="0"> الطائف<br>
+
+        <h3>3. في أي عام تأسست الدولة السعودية الأولى؟</h3>
+        <input type="radio" name="q3" value="1"> 1727م<br>
+        <input type="radio" name="q3" value="0"> 1824م<br>
+        <input type="radio" name="q3" value="0"> 1902م<br>
+        <input type="radio" name="q3" value="0"> 1932م<br>
+
+        <h3>4. في أي عام انتهت الدولة السعودية الأولى؟</h3>
+        <input type="radio" name="q4" value="0"> 1891م<br>
+        <input type="radio" name="q4" value="1"> 1818م<br>
+        <input type="radio" name="q4" value="0"> 1902م<br>
+        <input type="radio" name="q4" value="0"> 1744م<br>
+
+        <h3>5. من هو مؤسس الدولة السعودية الثانية؟</h3>
+        <input type="radio" name="q5" value="0"> الإمام محمد بن سعود<br>
+        <input type="radio" name="q5" value="1"> الإمام تركي بن عبدالله<br>
+        <input type="radio" name="q5" value="0"> الملك سعود بن عبدالعزيز<br>
+        <input type="radio" name="q5" value="0"> الإمام سعود الكبير<br>
+
+        <h3>6. ما هي عاصمة الدولة السعودية الثانية؟</h3>
+        <input type="radio" name="q6" value="1"> الرياض<br>
+        <input type="radio" name="q6" value="0"> الدرعية<br>
+        <input type="radio" name="q6" value="0"> مكة المكرمة<br>
+        <input type="radio" name="q6" value="0"> المدينة المنورة<br>
+
+        <h3>7. في أي عام استرد الملك عبدالعزيز مدينة الرياض؟</h3>
+        <input type="radio" name="q7" value="0"> 1932م<br>
+        <input type="radio" name="q7" value="1"> 1902م<br>
+        <input type="radio" name="q7" value="0"> 1824م<br>
+        <input type="radio" name="q7" value="0"> 1913م<br>
+
+        <h3>8. في أي عام تم إعلان توحيد المملكة العربية السعودية؟</h3>
+        <input type="radio" name="q8" value="1"> 1932م<br>
+        <input type="radio" name="q8" value="0"> 1902م<br>
+        <input type="radio" name="q8" value="0"> 1727م<br>
+        <input type="radio" name="q8" value="0"> 1953م<br>
+
+        <h3>9. من هو موحد المملكة العربية السعودية؟</h3>
+        <input type="radio" name="q9" value="0"> الإمام تركي بن عبدالله<br>
+        <input type="radio" name="q9" value="0"> الإمام محمد بن سعود<br>
+        <input type="radio" name="q9" value="1"> الملك عبدالعزيز بن عبدالرحمن آل سعود<br>
+        <input type="radio" name="q9" value="0"> الملك فيصل بن عبدالعزيز<br>
+
+        <h3>10. كم عدد المراحل التاريخية للدولة السعودية؟</h3>
+        <input type="radio" name="q10" value="0"> مرحلتان<br>
+        <input type="radio" name="q10" value="1"> ثلاث مراحل<br>
+        <input type="radio" name="q10" value="0"> أربع مراحل<br>
+        <input type="radio" name="q10" value="0"> خمس مراحل<br>
+
+        <br><br>
+        <button type="button" onclick="checkAnswers()">إظهار النتيجة</button>
+
+    </form>
+
+    <h2 id="result"></h2>
+
+    <hr>
+
+    <p>إعداد: ماهر حمزي</p>
+
+    <script>
+        function checkAnswers() {
+            var score = 0;
+            for (var i = 1; i <= 10; i++) {
+                var options = document.getElementsByName("q" + i);
+                for (var j = 0; j < options.length; j++) {
+                    if (options[j].checked && options[j].value == "1") {
+                        score++;
+                    }
+                }
+            }
+            document.getElementById("result").innerHTML = "نتيجتك هي: " + score + " من 10";
+        }
+    </script>
+
+</body>
+</html>
